@@ -1,0 +1,200 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Bebas+Neue&family=Playwrite+HU:wght@100..400&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    font-family: "Barlow", sans-serif;
+}
+
+:root {
+    --header-bg: rgb(12, 43, 78);
+    --section-bg: #060771;
+    --white: #fff;
+    --primary: #43ea87;
+}
+
+
+header {
+    width: 100%;
+    height: 100vh;
+    background-color: var(--header-bg);
+}
+
+header .navbar {
+    width: 100%;
+    height: 60px;
+    background-color: var(--section-bg);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    /* display: none; */
+}
+
+
+header .navbar .logo img {
+    width: 150px;
+    height: auto;
+}
+
+
+header .navbar .nav-links {
+    width: 50%;
+    height: auto;
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-end;
+    /* display: none; */
+}
+
+header .navbar .nav-links li {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    padding: 10px 20px;
+    cursor: pointer;
+    position: relative;
+}
+
+header .navbar .nav-links li::before {
+    content: "";
+    position: absolute;
+    height: 2px;
+    /* top: 0; */
+    left: 0;
+    bottom: 0;
+    width: 0px;
+    background-color: var(--primary);
+    transition: width 0.3s ease;
+
+}
+
+header .navbar .nav-links li:hover::before {
+    width: 100%;
+}
+
+header .navbar .nav-links li a {
+    color: var(--white);
+}
+
+
+header .navbar .nav-links li .submenu {
+    position: absolute;
+    top: 45px;
+    left: -10px;
+    background-color: var(--section-bg);
+    display: none;
+}
+
+header .navbar ul li:hover>.submenu {
+    display: initial;
+}
+
+header .navbar .nav-links li .submenu li {
+    border-top: 1px solid #ffffff3b;
+
+}
+
+.menu-btn {
+    position: absolute;
+    top: 10px;
+    cursor: pointer;
+    width: 25px;
+    display: none;
+    transition: 0.4s;
+}
+
+.menu-btn .humberger-btn {
+    position: fixed;
+    right: 10px;
+    top: 1.2rem;
+    width: 25px;
+    height: 3px;
+    background-color: var(--white);
+    border-radius: 5px;
+    z-index: 10;
+    transition: 0.4s;
+
+
+}
+
+.menu-btn .humberger-btn::before {
+    position: absolute;
+    content: "";
+    width: 100%;
+    height: 3px;
+    background-color: var(--white);
+    top: 8px;
+    border-radius: 5px;
+    transition: 0.4s;
+}
+
+.menu-btn .humberger-btn::after {
+    position: absolute;
+    content: "";
+    width: 100%;
+    height: 3px;
+    background-color: var(--white);
+    top: 17px;
+    right: 0;
+    border-radius: 5px;
+    transition: 0.4s;
+}
+
+
+/* .open {
+    transform: rotate(360deg);
+    background-color: transparent;
+}
+
+.open::before {
+    transform: rotate(45deg)translate(3px, 2px);
+}
+
+.open::after {
+    transform: rotate(-45deg)translate(5px, -4px);
+    width: 100%;
+} */
+
+
+
+
+
+
+section {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    position: relative;
+}
+
+.left {
+    width: 50%;
+    height: 50%;
+    border: 1px var(--white);
+}
+
+.right {
+    width: 50%;
+    height: 50%;
+    border: 1px var(--white);
+}
+
+
+.left .about-panel {
+    width: 100%;
+    border: 1px solid var(--white);
+    align-items: center;
+    color: #ffffff45;
+    padding: 10px;
+}
+
+
+
